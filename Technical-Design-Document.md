@@ -50,3 +50,9 @@ Game ini dibuat dengan menggunakan Unity2D game engine.
 | Programming language     | C#             |
 
 # Technical Feature
+
+**1. Class Diagram**
+
+![](https://drive.google.com/file/d/1QmEtbs9y6BPpYkrvBH4pndJX0eBMuC3h/view?usp=sharing)
+
+**2. Activity Diagram**
