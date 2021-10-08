@@ -1,3 +1,52 @@
 # **Introduction**
 
-_Incremental game_ yang dikenal dengan nama _clicker games_, _clicking games_ (di PC), atau _tap games_ (_mobile_) adalah _video game_ dimana pemain cukup mengklik _mouse_ atau men_tap_ layar _smartphone_. 
+_Incremental game_ yang dikenal dengan nama _clicker games_, _clicking games_ (di PC), atau _tap games_ (_mobile_) adalah _video game_ dimana pemain cukup mengklik _mouse_ atau menekan layar _smartphone_ untuk mengumpulkan _gold_.
+
+**1. Purposive & Objective**
+
+_Incremental game_ dapat dimainkan di sela-sela waktu luang pemain. Target utama _game_ ini adalah mengumpulkan _gold_, membuka dan meningkatkan _resources_, serta membuka _achievement_.
+
+**2. Project Scope**
+
+Pada game ini, akan diberikan fitur-fitur berikut:
+* _Gold Auto Collection_
+* _Resource unlock_
+* _Resource uprade_
+* _Achievement unlock_
+
+# Technical Overview
+
+**1. Target System Requirements**
+
+Platform/OS: Android 4.1 API 16
+
+RAM: 1 GB
+
+**2. Tools Used**
+
+| Users          | Tools                        | Use              |
+|----------------|------------------------------|------------------|
+| Prog           | _Unity_                      | ver 2018.3.3f1   |
+| Prog           | Android SDK (Android Studio) | ver 2020.3.1.24  |
+| Prog           | Firebase                     | ver 8.3.0        |
+
+**3. Engines & Middleware**
+
+Game ini dibuat dengan menggunakan Unity2D game engine.
+
+**4. File Format**
+
+|             |              |                                 |
+|-------------|--------------|---------------------------------|
+| Assets      | .png         | Image yang digunakan di game    |
+| Scripts     | .cs          | Game script                     |
+
+**5. Technical Code**
+* Technical Specification
+
+|                          |                |
+|--------------------------|----------------|
+| Platform                 | Android mobile |
+| Programming language     | C#             |
+
+# Technical Feature
