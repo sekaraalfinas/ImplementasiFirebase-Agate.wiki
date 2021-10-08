@@ -75,7 +75,7 @@ Setelah mencapai jumlah _gold_ tertentu dan membuka _resources_, pemain akan bis
 
 **2. Activity Diagram**
 
-
+![Diagram2](https://ibb.co/vvbNBx9)
 
 # Administrative Data
 
