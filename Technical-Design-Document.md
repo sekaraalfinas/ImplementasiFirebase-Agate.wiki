@@ -71,11 +71,11 @@ Setelah mencapai jumlah _gold_ tertentu dan membuka _resources_, pemain akan bis
 
 **1. Class Diagram**
 
-![Diagram](https://ibb.co/w6f0V7G)
+[Class Diagram](https://drive.google.com/file/d/1QmEtbs9y6BPpYkrvBH4pndJX0eBMuC3h/view?usp=sharing)
 
 **2. Activity Diagram**
 
-![Diagram2](https://ibb.co/vvbNBx9)
+[Activity Diagram](https://drive.google.com/file/d/1rmIgJHMddulW7MttsD6sqO99xZUTJN5y/view?usp=sharing)
 
 # Administrative Data
 
