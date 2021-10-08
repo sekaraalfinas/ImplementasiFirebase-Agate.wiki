@@ -71,7 +71,7 @@ Setelah mencapai jumlah _gold_ tertentu dan membuka _resources_, pemain akan bis
 
 **1. Class Diagram**
 
-![](https://drive.google.com/file/d/1QmEtbs9y6BPpYkrvBH4pndJX0eBMuC3h/view?usp=sharing)
+![Diagram](https://ibb.co/w6f0V7G)
 
 **2. Activity Diagram**
 
