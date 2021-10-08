@@ -51,8 +51,52 @@ Game ini dibuat dengan menggunakan Unity2D game engine.
 
 # Technical Feature
 
+**1. _Gold Auto Collection_**
+
+Pada game, _gold_ akan otomatis dikumpulkan setiap detik. Banyaknya _gold_ yang dikumpulkan setiap detik tergantung pada tingkat apa _resource_ yang sudah dicapai. Semakin tinggi _resource_, semakin banyak _gold_ yang bisa dikumpulkan tiap detik.
+
+**2. _Resource unlock_**
+
+Jika pemain telah mengumpulkan sejumlah _gold_, maka pemain bisa membuka _resource_ baru.
+
+**3. _Resource upgrade_**
+
+Setelah mengumpulkan sejumlah _gold_, pemain bisa meningkatkan _resource_ yang ada.
+
+**4. _Achievement unlock_**
+
+Setelah mencapai jumlah _gold_ tertentu dan membuka _resources_, pemain akan bisa _unlock achievement_.
+
+# Technical Design
+
 **1. Class Diagram**
 
 ![](https://drive.google.com/file/d/1QmEtbs9y6BPpYkrvBH4pndJX0eBMuC3h/view?usp=sharing)
 
 **2. Activity Diagram**
+
+
+
+# Administrative Data
+
+**Other**
+
+| Item              | Value                     | Note                                |
+|-------------------|---------------------------|-------------------------------------|
+| Firebase account  | sekarshasty@gmail.com     | Email yang digunakan untuk firebase |
+| Username          | Sekar Ayu                 | username pada firebase              |
+
+# Reusable Codes
+
+**1. Object Pools Module**
+
+-
+
+**2. How To Use**
+
+-
+
+# Other Notes
+
+-
+
