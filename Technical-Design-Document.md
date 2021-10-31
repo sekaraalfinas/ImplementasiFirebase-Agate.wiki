@@ -71,11 +71,12 @@ Setelah mencapai jumlah _gold_ tertentu dan membuka _resources_, pemain akan bis
 
 **1. Class Diagram**
 
-[Class Diagram](https://drive.google.com/file/d/1QmEtbs9y6BPpYkrvBH4pndJX0eBMuC3h/view?usp=sharing)
+<img width="100%" src="https://raw.githubusercontent.com/sekaraalfinas/tdd/main/1.png?token=AT74WRNT3E4I4755TQAYGOLBQ6YSM">
 
 **2. Activity Diagram**
 
-[Activity Diagram](https://drive.google.com/file/d/1rmIgJHMddulW7MttsD6sqO99xZUTJN5y/view?usp=sharing)
+<img width="70%" src="https://raw.githubusercontent.com/sekaraalfinas/tdd/main/2.png?token=AT74WRNSQIVHNU6MZYVWKVDBQ6YXE">
+
 
 # Administrative Data
 
@@ -88,15 +89,9 @@ Setelah mencapai jumlah _gold_ tertentu dan membuka _resources_, pemain akan bis
 
 # Reusable Codes
 
-**1. Object Pools Module**
 
--
-
-**2. How To Use**
-
--
 
 # Other Notes
 
--
+
 
